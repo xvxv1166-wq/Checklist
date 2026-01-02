@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>慢生活願望清單</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>慢生活願望清單</h1>
+            <p class="subtitle">不再忘記，也不必著急，慢慢實現就好。</p>
+        </header>
+
+        <div id="addModal" class="modal">
+            <div class="modal-content">
+                <button id="closeModalBtn" class="close-btn">&times;</button>
+                <div class="form-group">
+                    <label for="wishName">我想...</label>
+                    <input type="text" id="wishName" placeholder="寫下你的願望（例如：學會沖一杯好咖啡）">
+                </div>
+
+                <div class="form-group" style="display: flex; gap: 1rem;">
+                    <div style="flex: 1;">
+                        <label for="wishType">類型</label>
+                        <select id="wishType">
+                            <option value="life">生活</option>
+                            <option value="travel">旅行</option>
+                            <option value="learn">學習</option>
+                            <option value="material">物質</option>
+                            <option value="heart">心願</option>
+                        </select>
+                    </div>
+                    <div style="flex: 1;">
+                        <label for="wishImportance">重要程度</label>
+                        <select id="wishImportance">
+                            <option value="low">隨緣</option>
+                            <option value="medium">不錯</option>
+                            <option value="high">很想</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="nextStep">第一小步 (First Step)</label>
+                    <input type="text" id="nextStep" placeholder="這一刻，你可以做的最小行動是？（例如：查一種咖啡豆）">
+                </div>
+
+                <button id="addBtn" class="btn-primary">放入願望清單</button>
+            </div>
+        </div>
+
+        <button id="fabBtn" class="fab" title="新增願望">＋</button>
+
+        <nav class="tabs" id="statusTabs">
+            <button class="tab-btn active" data-status="active">🚀 進行清單</button>
+            <button class="tab-btn" data-status="preparing">🚶‍♂️ 準備中</button>
+            <button class="tab-btn" data-status="acting">🔥 正在行動</button>
+            <button class="tab-btn" data-status="completed">✅ 已完成</button>
+        </nav>
+
+        <div id="wishList" class="wish-list">
+            <!-- Wishes will be injected here -->
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <div class="empty-icon">🍃</div>
+            <p>這裡還沒有願望，試著寫下第一個吧。</p>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
